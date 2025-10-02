@@ -2,5 +2,5 @@
   "function": "verifyLoanAgainstCollateral",
   "code_file": "tmp/x.wasm",
   "input": {"collateral":"0.5","loan":"15000000"},
-  "secret": {"CMC_API_KEY": "1f1c754a-8c13-4b2e-8056-2d92adb1b8be111"}
+  "secret": {"CMC_API_KEY": "{{ .YOUR_CMC_API_KEY }}"}
 }
